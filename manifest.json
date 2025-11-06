@@ -1,0 +1,21 @@
+{
+  "name": "Glow Book",
+  "short_name": "GlowBook",
+  "description": "A gentle teal & gold journal with gratitude, affirmations, meals, self\u2011care and shopping.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0B1413",
+  "theme_color": "#0F766E",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

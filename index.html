@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Glow Book</title>
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#0F766E">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <h1>Glow Book</h1>
+    <div class="date-nav">
+      <button id="prevDay" aria-label="Previous day">◀</button>
+      <input id="datePicker" type="date" />
+      <button id="nextDay" aria-label="Next day">▶</button>
+    </div>
+  </header>
+
+  <main>
+    <section id="tabs">
+      <button class="tab active" data-target="today">Today</button>
+      <button class="tab" data-target="meals">Meals</button>
+      <button class="tab" data-target="selfcare">Self-Care</button>
+      <button class="tab" data-target="shopping">Shopping</button>
+      <button class="tab" data-target="week">Week</button>
+      <button class="tab" data-target="month">Month</button>
+      <button class="tab" data-target="settings">Settings</button>
+    </section>
+
+    <section id="today" class="panel active">
+      <div class="card">
+        <h2>Daily Agenda</h2>
+        <div class="row">
+          <input id="agendaTime" placeholder="Time" />
+          <input id="agendaTitle" placeholder="What to do" />
+          <button id="addAgenda">Add</button>
+        </div>
+        <ul id="agendaList" class="list"></ul>
+      </div>
+
+      <div class="card">
+        <h2>Gratitude (3 prompts)</h2>
+        <textarea id="g1" rows="2" placeholder="1. Something I appreciate"></textarea>
+        <textarea id="g2" rows="2" placeholder="2. Someone I’m grateful for"></textarea>
+        <textarea id="g3" rows="2" placeholder="3. A small joy today"></textarea>
+      </div>
+
+      <div class="card">
+        <h2>Affirmation of the Day</h2>
+        <input id="affirmation" placeholder="Prefilled — edit if you like" />
+      </div>
+
+      <div class="card">
+        <h2>Reflect & Summarise</h2>
+        <textarea id="reflection" rows="6" placeholder="How did today feel? What did I learn?"></textarea>
+      </div>
+
+      <div class="right">
+        <button id="saveToday" class="gold">Save Today</button>
+        <button id="shareToday">Share</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <small>Glow Book • Teal & Gold Edition</small>
+  </footer>
+</body>
+</html>

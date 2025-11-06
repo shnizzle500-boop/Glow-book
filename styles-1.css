@@ -1,0 +1,27 @@
+:root{
+  --teal:#0F766E; --gold:#E0B43C; --bg:#0B1413; --cream:#F9F6EF;
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;height:100%;background:linear-gradient(180deg, rgba(11,20,19,1) 0%, rgba(15,118,110,0.25) 40%, rgba(11,20,19,1) 100%);color:var(--cream);font-family:system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial}
+.topbar{position:sticky;top:0;background:var(--teal);padding:10px 12px;display:flex;align-items:center;justify-content:space-between;z-index:10}
+.topbar h1{margin:0;font-size:20px;color:var(--cream)}
+.date-nav{display:flex;gap:8px;align-items:center}
+.date-nav input, .date-nav button{height:32px;border-radius:8px;border:1px solid rgba(255,255,255,.15);background:#0b1413;color:var(--cream);padding:0 8px}
+main{padding:12px;max-width:720px;margin:0 auto}
+#tabs{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px}
+.tab{background:#132724;color:var(--cream);border:1px solid rgba(255,255,255,.12);padding:8px 10px;border-radius:999px}
+.tab.active{background:var(--gold);color:#000}
+.panel{display:none}
+.panel.active{display:block}
+.card{background:#12211F;border:1px solid rgba(255,255,255,.08);box-shadow:0 6px 20px rgba(0,0,0,.25);border-radius:16px;margin:12px 0;padding:12px}
+.card h2{margin:0 0 10px 0;font-size:18px;color:var(--cream)}
+.row{display:flex;gap:8px;align-items:center;margin:8px 0}
+input, textarea{width:100%;background:#0b1413;color:var(--cream);border:1px solid rgba(255,255,255,.15);border-radius:10px;padding:10px}
+button{background:#1a2f2c;color:var(--cream);border:1px solid rgba(255,255,255,.15);border-radius:10px;padding:10px 14px}
+button.gold{background:var(--gold);color:#000;border:none}
+.right{display:flex;gap:8px;justify-content:flex-end;margin-top:8px}
+.list{list-style:none;padding:0;margin:8px 0}
+.list li{display:flex;justify-content:space-between;align-items:center;padding:8px;border-bottom:1px dashed rgba(255,255,255,.12)}
+.footer{opacity:.7;text-align:center;margin:24px 0}
+.stack .mini{border-left:4px solid var(--gold);padding:8px;margin:6px 0;background:rgba(255,255,255,.03);border-radius:8px}
+.badge{display:inline-block;background:rgba(224,180,60,.15);color:#fff;padding:2px 8px;border-radius:999px;font-size:12px;margin-left:6px}
